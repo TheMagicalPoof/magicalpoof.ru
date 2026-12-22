@@ -36,6 +36,11 @@
       title: "3D VIEWER",
       url: "https://3dviewer.by/",
       image: "https://cdn.magicalpoof.by/3dviewer.png"
+    },
+    {
+      title: "CONVERTER BY",
+      url: "https://chromewebstore.google.com/detail/%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B5%D1%80-%D1%86%D0%B5%D0%BD-by/opmdgdnehgfafmolhegmllhieimnlnna",
+      image: "/projects/price-converter-by.png"
     }
   ];
   const links = [

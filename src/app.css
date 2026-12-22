@@ -55,6 +55,13 @@ select {
   background: transparent;
 }
 
+.site-nav a,
+.project-card,
+.link-card,
+.link-banner {
+  background-color: black;
+}
+
 .site-nav a {
   position: relative;
   display: inline-block;
@@ -104,6 +111,7 @@ select {
 .bg {
   position: fixed;
   z-index: 0;
+  pointer-events: none;
   width: 100%;
   height: 100%;
   overflow: hidden;
