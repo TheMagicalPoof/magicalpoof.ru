@@ -1,4 +1,4 @@
-# magicalpoof.ru
+# magicalpoof.by
 
 Personal site for Magical PooF.
 

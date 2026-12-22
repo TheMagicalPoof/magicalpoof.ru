@@ -10,32 +10,32 @@
   const nyanUnlockBackflipCount = 10;
   const nyanRainbowFrameCount = 12;
   const nyanRainbowFrameDelay = 150;
-  const licenseFrontImage = "https://cdn.magicalpoof.ru/hawai%20ld.png";
-  const licenseBackImage = "https://cdn.magicalpoof.ru/hawai%20ld%20backflip.png";
-  const logoImage = "https://cdn.magicalpoof.ru/magicalpoof.png";
-  const sadImage = "https://cdn.magicalpoof.ru/sad.png";
-  const nyanCatImage = "https://cdn.magicalpoof.ru/nyan-cat-original.gif";
+  const licenseFrontImage = "https://cdn.magicalpoof.by/hawai%20ld.png";
+  const licenseBackImage = "https://cdn.magicalpoof.by/hawai%20ld%20backflip.png";
+  const logoImage = "https://cdn.magicalpoof.by/magicalpoof.png";
+  const sadImage = "https://cdn.magicalpoof.by/sad.png";
+  const nyanCatImage = "https://cdn.magicalpoof.by/nyan-cat-original.gif";
   const nyanWaves = Array.from({ length: 7 }, (_, index) => index + 1);
   const projects = [
     {
       title: "CAPS TABLE",
-      url: "https://caps.magicalpoof.ru/",
-      image: "https://cdn.magicalpoof.ru/caps-table-icon.png"
+      url: "https://caps.magicalpoof.by/",
+      image: "https://cdn.magicalpoof.by/caps-table-icon.png"
     },
     {
       title: "GLYPH",
-      url: "https://glyph.magicalpoof.ru/",
-      image: "https://cdn.magicalpoof.ru/glyph-icon.png"
+      url: "https://glyph.magicalpoof.by/",
+      image: "https://cdn.magicalpoof.by/glyph-icon.png"
     },
     {
       title: "CUTE PLANT",
       url: "https://t.me/cute_plant_bot",
-      image: "https://cdn.magicalpoof.ru/cute-plant-icon.png"
+      image: "https://cdn.magicalpoof.by/cute-plant-icon.png"
     },
     {
       title: "3D VIEWER",
       url: "https://3dviewer.by/",
-      image: "https://cdn.magicalpoof.ru/3dviewer.png"
+      image: "https://cdn.magicalpoof.by/3dviewer.png"
     }
   ];
   const links = [
@@ -57,19 +57,19 @@
     {
       title: "GITHUB",
       url: "https://github.com/TheMagicalPoof",
-      image: "https://cdn.magicalpoof.ru/github_icon.png"
+      image: "https://cdn.magicalpoof.by/github_icon.png"
     }
   ];
   const linkBanners = [
     {
       title: "VARD",
       url: "https://vard.cc/",
-      image: "https://cdn.magicalpoof.ru/btn_vard_on.webp"
+      image: "https://cdn.magicalpoof.by/btn_vard_on.webp"
     },
     {
       title: "SIM.RED",
       url: "https://sim.red/",
-      image: "https://cdn.magicalpoof.ru/redsim.webp"
+      image: "https://cdn.magicalpoof.by/redsim.webp"
     }
   ];
 
